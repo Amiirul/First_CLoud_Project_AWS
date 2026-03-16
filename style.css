@@ -1,0 +1,44 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  scroll-behavior: smooth;
+}
+
+#hero {
+  background: linear-gradient(135deg, #4b6cb7, #182848);
+}
+
+#hero h1 {
+  font-weight: 700;
+  font-size: 3rem;
+}
+
+#hero p {
+  font-size: 1.25rem;
+}
+
+.skill-card {
+  font-weight: 600;
+  font-size: 1.2rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: default;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card-img-top {
+  object-fit: cover;
+  height: 200px;
+}
+
+footer {
+  font-size: 0.9rem;
+}
+
+#aws-hosting .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
